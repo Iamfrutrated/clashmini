@@ -1,4 +1,22 @@
-.venv/
-__pycache__/
-*.py[cod]
-.pytest_cache/
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+.wrangler/
+
+# Logs
+logs/
+*.log
+.pm2/
+
+# Env
+.env
+.dev.vars
+
+# Backups
+*.tar.gz
+*.zip
+
+# Archive of unrelated files
+_archive/
