@@ -29,6 +29,9 @@
 4. 🏰 Send troops across the bridges to destroy enemy **Princess Towers**, then the **King Tower** for an instant win.
 5. ⏱️ If neither King falls in 3 minutes, the game goes to **Sudden Death** — the first crown wins.
 
+## 🌐 Live URL
+- **Production (Cloudflare)**: https://88ed5f64-7a47-4c08-a066-b3c74307544a.vip.gensparksite.com
+
 ## 🔌 Functional Entry URIs
 - `GET /` — The game (HTML page, loads the canvas + UI).
 - `GET /static/game.js` — Game engine (all logic, AI, rendering).
@@ -56,8 +59,8 @@
 5. Tune balance (troop stats, AI think time, elixir rate) based on playtesting.
 
 ## 🚀 Deployment
-- **Platform**: Cloudflare Pages (edge).
-- **Status**: ✅ Active (running locally in sandbox via PM2 + Wrangler Pages dev).
+- **Platform**: Cloudflare (Workers for Platform), Genspark-managed hosting.
+- **Status**: ✅ Live in production at the URL above.
 - **Tech Stack**: Hono + TypeScript + Vite + HTML5 Canvas + vanilla JS.
 - **Local dev**:
   ```bash
